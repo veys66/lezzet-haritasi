@@ -535,3 +535,10 @@ button.rz { font: inherit; font-size: 12.5px; font-weight: 600; cursor: help; }
 .sk-kay summary::-webkit-details-marker{display:none}
 .sk-kay ul{margin:.35rem 0 0;padding-left:1rem}
 .sk-kay a{color:inherit}
+.sk-ipucu { margin: 6px 0 0; font-size: 14px; line-height: 1.45; color: var(--ink); }
+.sk-ipucu::before { content: "İpucu · "; font-weight: 700; color: var(--red-deep); }
+.sk-ets { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.sk-et { font-size: 12px; font-weight: 600; color: var(--body); background: var(--bg-soft, #f4f2ef); border-radius: 999px; padding: 2px 8px; }
+.sk-filtre { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 4px; }
+.sk-sec.sk-on .sk-list li:not(.sk-hit) { display: none; }
+.sk-sec.sk-on .nk-h.sk-bos, .sk-sec.sk-on .sk-list.sk-bos { display: none; }

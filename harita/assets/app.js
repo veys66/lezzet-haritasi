@@ -457,4 +457,23 @@
       });
     });
   }
+
+  document.querySelectorAll('[data-sk-filtre]').forEach(f => {
+    const sec = f.closest('.sk-sec');
+    f.addEventListener('click', ev => {
+      const b = ev.target.closest('[data-sk-et]'); if (!b) return;
+      const on = b.getAttribute('aria-pressed') !== 'true';
+      f.querySelectorAll('[data-sk-et]').forEach(x => x.setAttribute('aria-pressed', 'false'));
+      b.setAttribute('aria-pressed', String(on));
+      const k = on ? b.dataset.skEt : null;
+      sec.classList.toggle('sk-on', !!k);
+      sec.querySelectorAll('.sk-list').forEach(ol => {
+        let n = 0;
+        ol.querySelectorAll('li').forEach(li => { const hit = !!k && (li.dataset.et || '').split(' ').includes(k); li.classList.toggle('sk-hit', hit); n += hit; });
+        ol.classList.toggle('sk-bos', !!k && !n);
+        const h = ol.previousElementSibling; if (h && h.classList.contains('nk-h')) h.classList.toggle('sk-bos', !!k && !n);
+        if (k && n) { const d = ol.closest('details'); if (d) d.open = true; }
+      });
+    });
+  });
 })();
