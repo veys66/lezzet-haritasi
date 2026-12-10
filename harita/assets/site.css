@@ -542,3 +542,18 @@ button.rz { font: inherit; font-size: 12.5px; font-weight: 600; cursor: help; }
 .sk-filtre { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 4px; }
 .sk-sec.sk-on .sk-list li:not(.sk-hit) { display: none; }
 .sk-sec.sk-on .nk-h.sk-bos, .sk-sec.sk-on .sk-list.sk-bos { display: none; }
+.lz-line p { margin: 0; font-size: 14.5px; line-height: 1.7; color: var(--body); }
+.lz-line a { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--line); }
+.lz-line { padding-top: 8px; padding-bottom: 8px; }
+.all-acc { margin-top: 24px; border-top: 1px solid var(--hair); }
+.all-acc > summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; cursor: pointer; list-style: none; padding-top: 18px; padding-bottom: 18px; font-weight: 700; color: var(--ink); font-size: 17px; }
+.all-acc > summary::-webkit-details-marker { display: none; }
+.all-acc > summary b { font-weight: 600; color: var(--muted); font-size: 14px; }
+.all-acc > summary::after { content: "+"; font-size: 22px; font-weight: 400; color: var(--muted); }
+.all-acc[open] > summary::after { content: "–"; }
+.all-acc > summary span { flex: 1; }
+.sk-list .rz-main .band { margin-left: 8px; font-size: 13px; color: var(--muted); font-weight: 600; }
+.sk-list .rz-tags { display: inline-flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.lz-more-in { font-size: 14.5px; line-height: 1.7; margin-top: 4px; }
+.lz-more-in summary { cursor: pointer; color: var(--muted); font-weight: 600; }
+.lz-more-in a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
