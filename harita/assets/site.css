@@ -557,3 +557,8 @@ button.rz { font: inherit; font-size: 12.5px; font-weight: 600; cursor: help; }
 .lz-more-in { font-size: 14.5px; line-height: 1.7; margin-top: 4px; }
 .lz-more-in summary { cursor: pointer; color: var(--muted); font-weight: 600; }
 .lz-more-in a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.rehber-line { padding-top: 8px; padding-bottom: 4px; }
+.rehber-acc > summary { font-size: 14.5px; color: var(--body); font-weight: 500; }
+.rehber-acc > summary b { color: var(--ink); }
+.rehber-acc[open] > summary { margin-bottom: 8px; }
+p.sk-ets { display: block; margin: 4px 0 0; font-size: 13px; color: var(--muted); }
